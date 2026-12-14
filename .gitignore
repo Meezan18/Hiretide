@@ -1,0 +1,17 @@
+# Dependencies (re-created by `npm install`)
+node_modules/
+
+# Build output (re-created by `npm run build`)
+client/dist/
+
+# Secrets - NEVER commit these
+.env
+
+# Local database files
+server/data/
+*.db
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
